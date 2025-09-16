@@ -1,0 +1,286 @@
+:root {
+    --Purple-100: hsl(254, 88%, 90%);
+    --Purple-500: hsl(256, 67%, 59%);
+    --Yellow-100: hsl(31, 66%, 93%);
+    --Yellow-500: hsl(39, 100%, 71%);
+    --White: hsl(0, 0%, 100%);
+    --Black: hsl(0, 0%, 7%);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    height: 100vh;
+    background-color: hsl(0, 0%, 96%);
+    font-size: 18px;
+
+    font-family: 'DM Sans', sans-serif;
+}
+
+main {
+    display: grid;
+    grid-template-rows: 20.25rem 3.6875rem 9.75rem 15.375rem;
+    grid-template-areas:
+        "card3 card1 card1 card5"
+        "card3 card2 card8 card5"
+        "card4 card2 card8 card5"
+        "card4 card6 card7 card7";
+
+    padding: 80px 100px;
+    gap: 32px;
+}
+
+
+.container-1,
+.container-2,
+.container-3,
+.container-4,
+.container-5,
+.container-6,
+.container-7,
+.container-8 {
+    border-radius: 8px;
+}
+
+.container-3,
+.container-4 {
+    max-width: 257px;
+}
+
+.container-1 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    grid-area: card1;
+    background-color: var(--Purple-500);
+    text-align: center;
+
+
+    & h1 {
+        color: var(--White);
+        font-size: 60px;
+        margin-bottom: 16px;
+        line-height: 55px;
+        font-weight: 500;
+        text-align: center;
+
+    }
+
+    & p {
+        color: var(--White);
+        line-height: 28px;
+        max-width: 300px;
+        margin-bottom: 24px;
+    }
+
+    & span {
+        color: var(--Yellow-500);
+    }
+
+    & img {
+        height: 30px;
+    }
+}
+
+.container-2 {
+    grid-area: card2;
+    position: relative;
+    background-color: var(--White);
+    overflow: hidden;
+    padding: 24px;
+
+    & h1 {
+        color: var(--Black);
+        line-height: 24px;
+        font-size: 2rem;
+        font-weight: 500;
+        margin-top: 100px;
+    }
+
+    & img {
+        scale: 1.26;
+        top: 40px;
+        left: 51px;
+        position: absolute;
+        max-width: 300px;
+    }
+}
+
+.container-3 {
+    grid-area: card3;
+    background-color: var(--Yellow-100);
+    text-align: left;
+    padding: 80px 32px;
+
+    & span {
+        color: var(--Purple-500);
+    }
+
+    & img {
+        width: 190px;
+        margin-top: 40px;
+    }
+
+    & h1 {
+        color: var(--Black);
+        font-size: 40px;
+        line-height: 38px;
+        font-weight: 500;
+    }
+}
+
+.container-4 {
+    grid-area: card4;
+    background-color: var(--Yellow-500);
+    padding: 24px;
+    display: grid;
+    justify-items: center;
+
+    h1 {
+        color: var(--Black);
+        font-size: 40px;
+        line-height: 38px;
+        letter-spacing: -1px;
+        font-weight: 500;
+    }
+
+    & img {
+        margin-top: 50px;
+        height: 225px;
+        width: 220px;
+    }
+}
+
+.container-5 {
+    grid-area: card5;
+    background-color: var(--Purple-100);
+    overflow: hidden;
+    padding: 50px 30px;
+
+    & img {
+        position: relative;
+        object-position: left;
+        margin-top: 30px;
+        margin-bottom: 20px;
+        height: 320px;
+    }
+
+    & h1 {
+        color: var(--Black);
+        font-size: 30px;
+        line-height: 27px;
+        font-weight: 600;
+
+        display: flex;
+        align-items: center;
+    }
+}
+
+
+.container-6 {
+    grid-area: card6;
+    background-color: var(--White);
+    padding: 24px;
+    text-align: left;
+
+    & h1 {
+        color: var(--Black);
+        font-size: 70px;
+        line-height: 38px;
+        font-weight: 500;
+        margin-bottom: 24px;
+    }
+
+    & p {
+        margin-bottom: 24px;
+    }
+
+    & img {
+        max-width: 100%;
+        height: 70px;
+    }
+}
+
+.container-7 {
+    grid-area: card7;
+    background-color: var(--Purple-500);
+    padding: 24px;
+
+    display: flex;
+    flex-direction: row-reverse;
+
+    & h1 {
+        color: var(--White);
+        font-size: 40px;
+        line-height: 38px;
+        font-weight: 500;
+        display: flex;
+        align-items: center;
+    }
+}
+
+.container-8 {
+    grid-area: card8;
+    background-color: var(--Yellow-500);
+    padding: 30px 24px;
+    position: relative;
+    overflow: hidden;
+
+    & h1 {
+        color: var(--Black);
+        font-size: 30px;
+        line-height: 24px;
+        font-weight: 600;
+    }
+
+    & img {
+        position: absolute;
+        max-width: 100%;
+        bottom: -70px;
+        right: 0;
+        padding-inline: 24px;
+    }
+}
+
+@media (max-width: 1200px) {
+    main {
+        display: flex;
+        flex-direction: column;
+        padding: 32px 16px;
+    }
+
+    .container-1,
+    .container-2,
+    .container-3,
+    .container-4,
+    .container-5,
+    .container-6,
+    .container-7,
+    .container-8 {
+        padding: 32px;
+        max-width: unset;
+    }
+
+    .container-7 {
+        display: flex;
+        flex-direction: column;
+        gap: 24px;
+
+        & img {
+            object-fit: contain;
+            height: 200px;
+        }
+    }
+
+    .container-8 {
+        & img {
+            height: 100px;
+        }
+    }
+}
